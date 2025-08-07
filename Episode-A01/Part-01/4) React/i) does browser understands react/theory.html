@@ -1,0 +1,50 @@
+Q) Does browser understands react?
+Ans) Browser do not understands react code, so what we have to do is and neither our project is configured to use react.
+    What we have to do to use react is to firt of all get react code into our project.
+    
+
+Q) First way of adding react into our project is via CDN?
+Ans) Search Google: cdn react
+     open: react cdn links -> official react documents.
+     
+
+
+Q) What is CDN?
+Ans) CDN or Content Delivery Network, these are the website, where this react has been hosted, 
+     and we are just pulling react code from there into our project.
+
+<script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+these are cdn links.
+
+
+
+these script src link we open we can see some javascript piece of code, 
+these code written by some facebook developers, we developers pull this code to our project and build large scale applications.
+
+first script React is for react code for development and 
+second script ReactDom is for react is not only use in web applications react also use mobile applications, 3d etc..
+and ReactDom is like a bridge between browser and our project to understands react code for browsers.
+
+
+Q) what is crossorigin in CDN links script?
+Ans) The crossorigin attribute in HTML is used to configure Cross-Origin Resource Sharing (CORS) for elements like 
+     <audio>, <img>, <link>, and <script>.It tells the browser how to handle resources loaded from a different domain (origin).
+
+Common values:
+i) anonymous:
+
+a) Sends no credentials (no cookies, no HTTP auth).
+
+b) Used for simple loading, allows error reporting if the server sends the right CORS headers.
+
+ii) use-credentials:
+
+a) Sends credentials (cookies, auth headers).
+
+b) The server must allow this with proper Access-Control-Allow-Credentials header.
+
+Q) Why it matters (for scripts):
+i) Without crossorigin, you can’t see detailed errors from external scripts.
+
+ii) Helps control security and access when using CDNs or third-party content.

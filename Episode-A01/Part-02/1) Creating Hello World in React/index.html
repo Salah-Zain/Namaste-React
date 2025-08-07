@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+
+    <script>
+      const heading = React.createElement(
+        "h1",
+        { className: "head" },
+        "Hello World from React"
+      );
+      // we use React.createElement() fn for creating a element.
+      // React.createElement(
+      // "element tag",
+      // {this object is give attributes to a tags, attribute to a tag suppose: id:"" or class:"" or we can give multiple attributes id:"", xyz:""},
+      // "element tag content").
+
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+      // ReactDOM.createRoot fn is for creating root (eg: root is this <div id="root"></div>).
+      // ReactDOM.createRoot(document.getElementById("tag id)).
+
+      root.render(heading);
+      // root.render() injecting heading inside the root.
+    </script>
+  </body>
+</html>
+
+
